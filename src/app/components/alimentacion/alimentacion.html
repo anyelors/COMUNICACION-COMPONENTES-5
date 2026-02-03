@@ -1,0 +1,5 @@
+@for (p of productos(); track p.id) {
+    <div class="ficha" (click)="agregarProducto(p)">
+        <p>{{p.nombre}}</p>
+    </div>
+}

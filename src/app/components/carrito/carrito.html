@@ -1,0 +1,15 @@
+@for (p of productos(); track p.id) {
+<section>
+
+    <h4>{{p.nombre}}</h4>
+    <p>{{p.precio}}</p>
+    <input type="text" [value]=p.cantidad min="1" (input)="cambiarCantidad(p.id, +$event.target.value)">
+    <p>Subtotal: {{p.precio * p.cantidad}}</p>
+    <button (click)="eliminar(p.id)"></button>
+
+</section>
+
+<hr>
+
+<h3>Total Carrito: {{total()}}</h3>
+}
